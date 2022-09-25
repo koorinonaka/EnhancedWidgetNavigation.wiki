@@ -67,7 +67,7 @@ Whether it is possible to trigger the Accept event when the focus is on itself.
 ## InputMappingContext Customization
 ![InputMappingContext](https://raw.githubusercontent.com/wiki/koorinonaka/EnhancedWidgetNavigation/images/WidgetNavigation/f5fae727e203fe0726268e087ccd7095.png)
 
-You can override the [WidgetInputConfig](WidgetInputConfig.md) setting in ProjectSettings.
+You can override the [WidgetInputConfig](WidgetInputConfig) setting in ProjectSettings.
 
 ## Other BlueprintCallable Functions
 
