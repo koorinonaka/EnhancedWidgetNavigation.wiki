@@ -28,6 +28,6 @@ LocalPlayer must implement IEWN_Interface_LocalPlayerExtension. If your project 
 Specify the key mappings and event triggers for input, which can be overridden for each WidgetNavigation, but the defaults are used here. We also assume that you will be using a different DataAsset in your project. For example, disabling WASD for cursor movement.
 
 ## Details of Features
-- [WidgetNavigation](Features/WidgetNavigation.md)
-- [WidgetNavigationConnector](Features/WidgetNavigationConnector.md)
-- [WidgetInputConfig](Features/WidgetInputConfig.md)
+- [WidgetNavigation](WidgetNavigation)
+- [WidgetNavigationConnector](WidgetNavigationConnector)
+- [WidgetInputConfig](WidgetInputConfig)
