@@ -1,5 +1,3 @@
-# WidgetNavigationConnector
-
 WidgetInputConnector provides a connection between multiple WidgetNavigation.
 
 ## Usage
