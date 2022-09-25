@@ -1,5 +1,3 @@
-# WidgetNavigation
-
 WidgetNavigation provides navigation for a single PanelWidget.
 
 ## Using with PanelWidget
