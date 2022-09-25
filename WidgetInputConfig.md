@@ -1,5 +1,3 @@
-# WidgetInputConfig
-
 Set up key mappings and event triggers for input.
 
 ![WidgetInputConfig](https://raw.githubusercontent.com/wiki/koorinonaka/EnhancedWidgetNavigation/images/WidgetInputConfig/56659ac9ee81df76a7a5e7ba1b382c16.png)
