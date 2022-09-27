@@ -19,26 +19,26 @@ Note that the widget state will not be initialized without calling this.
 
 Several options can be added to WidgetNavigation.
 
-### LoopNavigation
+### Loop Navigation
 Navigation that loops horizontally and vertically.
 
-### IndependentNavigation
-Whether to disable navigation when attempting to move the key focus.
-
-Use when you want to have a single cursor for two or more navigations, but do not want it to move to the next navigation.
-
-### DistanceBasedNavigation
+### Distance-Based Navigation
 Navigation by distance based on each cell. The configuration is simple.
 
 Used for navigation in a GridPanel that is not uniformly sized and lined up.
 
-### WrapLines
+### Wrap Lines
 Whether to wrap navigation on line breaks such as grid panels.
 
 For example, if you move from the right edge further to the right, instead of moving to the left edge, move one line down to the left edge.
 
-### MouseEnabled
+### Mouse Enabled
 Stops navigation by mouse hover events.
+
+### Independent Navigation
+In WidgetNavigationConnector, whether to disable navigation when attempting to move key focus at the edge.
+
+Use when you want to have a single cursor for two or more navigations, but do not want it to move to the next navigation.
 
 ## Navigation Events
 ![NavigationEvents](https://raw.githubusercontent.com/wiki/koorinonaka/EnhancedWidgetNavigation/images/WidgetNavigation/733bfd2f200387ab41cba3ee66119fa6.png)
