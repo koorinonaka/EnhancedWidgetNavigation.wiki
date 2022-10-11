@@ -17,11 +17,11 @@ Open ProjectSettings and add some settings.
 
 ![PlayerInputClass](https://raw.githubusercontent.com/wiki/koorinonaka/EnhancedWidgetNavigation/images/2422e2f482e8c4ce88f52dedfbe63e0b.png)
 
-Change DefaultPlayerInputClass/UEnhancedInputComponent to use EnhancedInput.
+Change DefaultPlayerInputClass/DefaultInputComponentClass to use EnhancedInput. PlayerInput requires an implementation of IEWN_Interface_PlayerInputExtension. If your project has its own class, implement interface.
 
 ![LocalPlayerClass](https://raw.githubusercontent.com/wiki/koorinonaka/EnhancedWidgetNavigation/images/b66d56a9a20bc8dec16a6d7fe00ce96c.png)
 
-LocalPlayer must implement IEWN_Interface_LocalPlayerExtension. If your project has its own class, implement Interface.
+LocalPlayer also requires an implementation of IEWN_Interface_LocalPlayerExtension.
 
 ![WidgetInputConfig](https://raw.githubusercontent.com/wiki/koorinonaka/EnhancedWidgetNavigation/images/834c61a12311753d877323508c8d64b5.png)
 
