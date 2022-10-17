@@ -31,3 +31,6 @@ Specify the key mappings and event triggers for input, which can be overridden f
 - [WidgetNavigation](WidgetNavigation)
 - [WidgetNavigationConnector](WidgetNavigationConnector)
 - [WidgetInputConfig](WidgetInputConfig)
+
+## Example Project
+[EnhancedWidgetNavigationProject](https://github.com/koorinonaka/EnhancedWidgetNavigationProject)
