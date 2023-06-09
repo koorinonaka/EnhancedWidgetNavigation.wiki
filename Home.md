@@ -42,7 +42,6 @@ Open the Graph tab and add some events.
 
 ![SampleWidget](images/Tutorial/16462dd9d1afc64fa3a0c4603197d1c4.png)
 
-UserWidget（もしくはあなたのカスタムクラス）を継承したWidgetBlueprintを作成します。Navigationを追加するPanelWidget（ここではVerticalBox）を配置して、その子供に先ほど作成したNavigationButtonを配置します。
 Create a WidgetBlueprint that inherits UserWidget (or your custom class), place a PanelWidget (in this case a VerticalBox) that adds Navigation, and place the NavigationButton you just created.
 
 ![SampleWidget](images/Tutorial/7c31807c08a132c1dd32c404ee978bc8.png)
