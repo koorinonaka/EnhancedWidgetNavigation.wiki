@@ -51,6 +51,7 @@ Go to the graph and add Navigation to the PanelWidget.
 ![SampleWidget](images/Tutorial/fa70be9be0613ed57b6b01b6eedeb167.png)
 
 Call the WidgetNavigation.TickNavigation function on the Tick event.
+Transitions when a button is pressed should be handled here; it is recommended that only animations/effects be handled in the button widget event graph (OnNavigationFocused/Accepted).
 
 ![SampleWidget](images/Tutorial/dd89b14a34b99181c7e314b1eaf9dc92.gif)
 
